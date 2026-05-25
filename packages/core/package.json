@@ -1,0 +1,44 @@
+{
+  "name": "@firestore-mongo-shim/core",
+  "version": "0.0.1",
+  "description": "Pure translation logic and type definitions for firestore-mongo-shim",
+  "license": "MIT",
+  "author": "Bruno",
+  "homepage": "https://github.com/brunotx/firestore-mongo-shim",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brunotx/firestore-mongo-shim.git",
+    "directory": "packages/core"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

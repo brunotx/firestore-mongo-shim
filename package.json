@@ -1,0 +1,46 @@
+{
+  "name": "firestore-mongo-shim-workspace",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Monorepo for firestore-mongo-shim - drop-in Firestore replacement backed by MongoDB",
+  "license": "MIT",
+  "author": "Bruno",
+  "homepage": "https://github.com/brunotx/firestore-mongo-shim",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brunotx/firestore-mongo-shim.git"
+  },
+  "scripts": {
+    "build": "pnpm -r --filter \"./packages/**\" build",
+    "test": "pnpm -r --filter \"./packages/**\" test",
+    "test:watch": "pnpm -r --filter \"./packages/**\" test:watch",
+    "typecheck": "pnpm -r --filter \"./packages/**\" typecheck",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "format": "biome format --write .",
+    "clean": "pnpm -r exec rm -rf dist node_modules .turbo",
+    "changeset": "changeset",
+    "release": "pnpm build && changeset publish"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@changesets/cli": "^2.27.11",
+    "@types/node": "^22.10.5",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=18",
+    "pnpm": ">=8"
+  },
+  "packageManager": "pnpm@10.23.0",
+  "keywords": [
+    "firestore",
+    "mongodb",
+    "shim",
+    "compat",
+    "migration",
+    "firebase"
+  ]
+}

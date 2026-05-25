@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.turbo/
+coverage/
+.DS_Store
+*.log
+.env
+.env.local
+.vscode/
+.idea/
+*.tsbuildinfo
+.changeset/*.md
+!.changeset/README.md
+!.changeset/config.json
